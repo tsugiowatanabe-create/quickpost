@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x *)",
+      "Bash(bash -n /home/watanabe/blog-saas/setup.sh)",
+      "Bash(sh -n /home/watanabe/blog-saas/backend/entrypoint.sh)",
+      "Bash(python3 -c \"import compileall, sys; sys.exit\\(0 if compileall.compile_dir\\('/home/watanabe/blog-saas/backend', quiet=1\\) else 1\\)\")",
+      "Bash(python -c \"import pydantic_settings; print\\(pydantic_settings.__version__\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 *)",
+      "Bash(node *)",
+      "Bash(python -c \"from app.models.user_settings import UserSettings; from app.schemas.user_settings import UserSettingsRead, UserSettingsUpdate; from app.api.settings import _to_read; from app.services.scheduler_service import _pick_random_tone, _pick_random_genre; print\\('OK'\\)\")",
+      "Bash(npx --yes esbuild src/pages/Settings.jsx --loader=jsx --bundle=false --log-level=error)",
+      "Bash(npx --yes esbuild src/pages/Generate.jsx --loader=jsx --bundle=false --log-level=error)",
+      "Bash(npx --yes esbuild --bundle=false --log-level=error src/pages/Settings.jsx --outfile=/tmp/_s.js)",
+      "Bash(npx --yes esbuild --bundle=false --log-level=error src/pages/Generate.jsx --outfile=/tmp/_g.js)",
+      "Bash(npx vite *)",
+      "Bash(docker-compose ps *)",
+      "Bash(docker exec *)",
+      "Bash(curl -s http://localhost:8000/openapi.json)"
+    ]
+  }
+}

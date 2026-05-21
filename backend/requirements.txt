@@ -1,0 +1,33 @@
+# --- Web framework ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# --- DB ---
+SQLAlchemy==2.0.36
+psycopg[binary]==3.2.3
+alembic==1.14.0
+
+# --- Config / validation ---
+pydantic==2.10.4
+pydantic-settings==2.7.0
+email-validator==2.2.0
+
+# --- Auth / crypto ---
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+cryptography==44.0.0
+
+# --- External services ---
+anthropic==0.42.0
+httpx==0.28.1
+stripe==11.4.0
+sendgrid==6.11.0
+
+# --- Scheduler (daily auto-post) ---
+APScheduler==3.10.4
+
+# --- Dev / test ---
+pytest==8.3.4
+pytest-asyncio==0.25.0
